@@ -1,3 +1,10 @@
+This library is no longer maintained, but theres now an offical (and better) one at https://github.com/judge0/judge0-python
+=====
+
+
+
+-----
+
 judge0api
 ===========
 
